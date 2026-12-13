@@ -1,0 +1,22 @@
+# MATERIAL: price per 1 item. These override the automatic prices
+# (shop buy price * sell-fraction from config.yml).
+DIAMOND: 100
+EMERALD: 50
+GOLD_INGOT: 15
+IRON_INGOT: 10
+COPPER_INGOT: 3
+NETHERITE_INGOT: 1500
+COAL: 3
+REDSTONE: 2
+LAPIS_LAZULI: 3
+QUARTZ: 2
+COBBLESTONE: 1
+STONE: 1
+DEEPSLATE: 1
+OAK_LOG: 2
+WHEAT: 2
+SUGAR_CANE: 1
+BONE: 2
+STRING: 2
+GUNPOWDER: 5
+ROTTEN_FLESH: 1

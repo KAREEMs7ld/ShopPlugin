@@ -1,0 +1,125 @@
+# Item formats:
+#   MATERIAL: 5                      -> costs 5 money
+#   some_name:                       -> full format
+#     material: SPAWNER
+#     entity: ZOMBIE                 -> only for SPAWNER
+#     name: "<green>Zombie Spawner"  -> optional
+#     money: 50000                   -> optional price in money
+#     shards: 100                    -> optional price in shards (if both are set, BOTH are charged)
+#     give-shards: 50                -> instead of an item, gives the player shards (pay with money)
+# Max 9 categories in the main menu and 9 items per category.
+main-title: "Shop"
+
+categories:
+  shards:
+    title: "shard - shop"
+    icon: AMETHYST_SHARD
+    name: "<light_purple>Shards"
+    items:
+      pack_10:
+        material: AMETHYST_SHARD
+        name: "<light_purple>10 Shards"
+        give-shards: 10
+        money: 10000
+      pack_50:
+        material: AMETHYST_CLUSTER
+        name: "<light_purple>50 Shards"
+        give-shards: 50
+        money: 45000
+      pack_100:
+        material: BUDDING_AMETHYST
+        name: "<light_purple>100 Shards"
+        give-shards: 100
+        money: 85000
+
+  spawners:
+    title: "spawners - shop"
+    icon: SPAWNER
+    name: "<gold>Spawners"
+    items:
+      zombie:
+        material: SPAWNER
+        entity: ZOMBIE
+        money: 50000
+        shards: 50
+      skeleton:
+        material: SPAWNER
+        entity: SKELETON
+        money: 75000
+        shards: 75
+      spider:
+        material: SPAWNER
+        entity: SPIDER
+        money: 60000
+        shards: 60
+      creeper:
+        material: SPAWNER
+        entity: CREEPER
+        money: 100000
+        shards: 100
+      blaze:
+        material: SPAWNER
+        entity: BLAZE
+        money: 150000
+        shards: 150
+      iron_golem:
+        material: SPAWNER
+        entity: IRON_GOLEM
+        money: 300000
+        shards: 300
+
+  food:
+    title: "food - shop"
+    icon: COOKED_BEEF
+    name: "<green>Food"
+    items:
+      BAKED_POTATO: 5
+      SWEET_BERRIES: 3
+      MELON_SLICE: 2
+      CARROT: 3
+      APPLE: 4
+      COOKED_CHICKEN: 8
+      COOKED_BEEF: 10
+      GOLDEN_CARROT: 15
+      GOLDEN_APPLE: 100
+
+  gear:
+    title: "gear - shop"
+    icon: TOTEM_OF_UNDYING
+    name: "<aqua>Gear"
+    items:
+      OBSIDIAN: 20
+      CRYING_OBSIDIAN: 40
+      GLOWSTONE: 10
+      TOTEM_OF_UNDYING: 500
+      ENDER_PEARL: 30
+      GOLDEN_APPLE: 100
+      EXPERIENCE_BOTTLE: 25
+
+  nether:
+    title: "shop - nether"
+    icon: NETHERRACK
+    name: "<red>Nether"
+    items:
+      BLAZE_ROD: 20
+      NETHER_WART: 8
+      GLOWSTONE_DUST: 4
+      MAGMA_CREAM: 15
+      QUARTZ: 5
+      SOUL_SAND: 6
+      MAGMA_BLOCK: 8
+      OBSIDIAN: 20
+
+  end:
+    title: "shop - end"
+    icon: END_STONE
+    name: "<light_purple>End"
+    items:
+      ENDER_CHEST: 200
+      ENDER_PEARL: 30
+      END_STONE: 3
+      END_ROD: 10
+      CHORUS_FRUIT: 6
+      POPPED_CHORUS_FRUIT: 8
+      PURPUR_BLOCK: 5
+      SHULKER_SHELL: 250

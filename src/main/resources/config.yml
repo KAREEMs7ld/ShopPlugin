@@ -1,0 +1,18 @@
+starting-balance: 1000
+starting-shards: 0
+currency-symbol: "$"
+shards-name: "shards"
+
+# /sell: if an item has no price in sell.yml, it sells for (its shop buy price * sell-fraction)
+sell-fraction: 0.5
+
+auction:
+  tax: 0.05            # % taken from the seller when an item sells (0.05 = 5%)
+  duration-hours: 48   # listings expire after this long (owner can still take the item back)
+  max-listings: 10     # per player
+
+# Online players get shards automatically
+shard-reward:
+  enabled: true
+  amount: 1
+  interval-minutes: 3
